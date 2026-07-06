@@ -1,0 +1,8 @@
+{
+  "name": "Yayasan Accounting App",
+  "description": "Multi-tenant foundation accounting application with trial balance, general ledger, journal entries, and financial reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
